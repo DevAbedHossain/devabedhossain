@@ -9,8 +9,6 @@
 
 - 👨‍💻 All of my projects are available at [https://vercel.com/devabedhossain](https://vercel.com/devabedhossain)
 
-- 📝 I regularly write articles on [https://devabedhossain.com/](https://devabedhossain.com/)
-
 - 💬 Ask me about **next js, react, typescript, js, tailwind css**
 
 - 📫 How to reach me **devabedhossain@gmail.com**
